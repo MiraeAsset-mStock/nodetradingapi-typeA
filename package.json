@@ -1,7 +1,7 @@
 {
-  "name": "@mstock-mirae-asset/nodetradingapi-typeA",
+  "name": "@maps-mirae-asset/nodetradingapi-typea",
   "version": "1.0.0",
-  "description": "The official TypeScript/JavaScript client for mStock TypeA Trading API",
+  "description": "The official TypeScript/JavaScript client for MAPS TypeA Trading API",
   "main": "dist/lib/index.js",
   "types": "dist/lib/index.d.ts",
   "module": "dist/lib/index.js",
@@ -28,16 +28,16 @@
     "javascript",
     "websocket",
     "market-data",
-    "mstock",
+    "maps",
     "stock-market",
     "financial-api",
     "real-time-data"
   ],
-  "author": "mStock by Mirae Asset",
+  "author": "MAPS by Mirae Asset",
   "license": "MIT",
-  "homepage": "https://github.com/MiraeAsset-mStock/nodetradingapi-typeA#readme",
+  "homepage": "https://github.com/MiraeAsset-MAPS/nodetradingapi-typeA#readme",
   "bugs": {
-    "url": "https://github.com/MiraeAsset-mStock/nodetradingapi-typeA/issues"
+    "url": "https://github.com/MiraeAsset-MAPS/nodetradingapi-typeA/issues"
   },
   "engines": {
     "node": ">=18.0.0"
@@ -48,10 +48,9 @@
     "ws": "^8.14.0"
   },
   "devDependencies": {
-    "@types/node": "^18.19.123",
     "@types/ws": "^8.18.1",
     "ts-node": "^10.9.0",
-    "typescript": "^5.9.2"
+    "typescript": "^5.9.3"
   },
   "peerDependencies": {
     "typescript": ">=4.0.0"
@@ -69,7 +68,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MiraeAsset-mStock/nodetradingapi-typeA.git"
+    "url": "git+https://github.com/MiraeAsset-MAPS/nodetradingapi-typeA.git"
   },
   "publishConfig": {
     "access": "public",

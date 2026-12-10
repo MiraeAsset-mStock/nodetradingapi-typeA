@@ -20,7 +20,7 @@
  * // Basic configuration with required API key
  * const config: MConnectConfig = {
  *   api_key: 'your-api-key-here',
- *   baseUrl: 'https://api.mstock.trade',
+ *   baseUrl: 'https://api.miraeassetmaps.in',
  *   timeout: 10000,
  *   debug: true
  * };
@@ -47,7 +47,7 @@ export interface MConnectConfig {
      * If not provided, defaults to the production API URL.
      * Useful for testing with sandbox environments.
      * @type {string}
-     * @default 'https://api.mstock.trade'
+     * @default 'https://api.miraeassetmaps.in'
      */
     baseUrl?: string;
     
@@ -94,7 +94,7 @@ export interface MConnectConfig {
  * const wsConfig: MTickerConfig = {
  *   api_key: 'your-api-key-here',
  *   access_token: 'your-access-token-here',
- *   baseUrl: 'wss://ws.mstock.trade',
+ *   baseUrl: 'wss://ws.miraeassetmaps.in',
  *   maxReconnectionAttempts: 3,
  *   reconnectDelay: 2000
  * };
@@ -128,7 +128,7 @@ export interface MTickerConfig {
      * Optional WebSocket base URL.
      * If not provided, defaults to the production WebSocket URL.
      * @type {string}
-     * @default 'wss://ws.mstock.trade'
+     * @default 'wss://ws.miraeassetmaps.in'
      */
     baseUrl?: string;
     
