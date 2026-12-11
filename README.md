@@ -1,16 +1,16 @@
 # TradingAPI TypeA TypeScript/JavaScript SDK
 
-[![npm version](https://badge.fury.io/js/@mstock-mirae-asset%2Fnodetradingapi-typea.svg)](https://www.npmjs.com/package/@mstock-mirae-asset/nodetradingapi-typea)
+[![npm version](https://badge.fury.io/js/@maps-mirae-asset%2Fnodetradingapi-typea.svg)](https://www.npmjs.com/package/@maps-mirae-asset/nodetradingapi-typea)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen)](https://nodejs.org/)
 
 The official TypeScript/JavaScript client for communicating with the TypeA Trading API.
 
-mStock TypeA is a comprehensive trading API that provides capabilities required to build a complete investment and trading platform. Execute orders in real time, manage user portfolio, stream live market data (WebSockets), and more.
+MAPS TypeA is a comprehensive trading API that provides capabilities required to build a complete investment and trading platform. Execute orders in real time, manage user portfolio, stream live market data (WebSockets), and more.
 
 ## Documentation
 
-- [TradingAPI Documentation](https://tradingapi.mstock.com/)
+- [TradingAPI Documentation](https://tradingapi.miraeassetmaps.in/)
 - [Examples](./examples/)
 
 ## Requirements
@@ -19,16 +19,16 @@ mStock TypeA is a comprehensive trading API that provides capabilities required 
 
 ## Installation
 
-Install via [npm](https://www.npmjs.com/package/@mstock-mirae-asset/nodetradingapi-typea)
+Install via [npm](https://www.npmjs.com/package/@maps-mirae-asset/nodetradingapi-typea)
 
 ```bash
-npm install @mstock-mirae-asset/nodetradingapi-typea
+npm install @maps-mirae-asset/nodetradingapi-typea
 ```
 
 ## Getting started with API
 
 ```typescript
-import { MConnect } from '@mstock-mirae-asset/nodetradingapi-typea';
+import { MConnect } from '@maps-mirae-asset/nodetradingapi-typea';
 
 const apiKey = "your_api_key";
 const username = "your_username";
@@ -89,7 +89,7 @@ init();
 ## Getting started with WebSocket client
 
 ```typescript
-import { MTicker } from '@mstock-mirae-asset/nodetradingapi-typea';
+import { MTicker } from '@maps-mirae-asset/nodetradingapi-typea';
 
 const apiKey = "your_api_key";
 const accessToken = "generated_access_token";
@@ -241,7 +241,7 @@ npm run test
 ### WebSocket Usage Example
 
 ```typescript
-import { MTicker } from '@mstock-mirae-asset/nodetradingapi-typea';
+import { MTicker } from '@maps-mirae-asset/nodetradingapi-typea';
 // @ts-ignore
 const fs = require('fs');
 
@@ -318,7 +318,7 @@ Check the test files for detailed examples:
 
 MIT License - see [LICENSE](LICENSE) file for details.
 
-mStock By Mirae Asset Capital Markets (India) Pvt. Ltd. (c) 2025. Licensed under the MIT License.
+MAPS By Mirae Asset Capital Markets (India) Pvt. Ltd. (c) 2025. Licensed under the MIT License.
 
 
 ## Support

@@ -149,9 +149,9 @@ export const ROUTES = {
  */
 export const DEFAULTS = {
     /** @type {string} Primary API base URL for production environment */
-    baseURL: 'https://api.mstock.trade',
+    baseURL: 'https://api.miraeassetmaps.in',
     /** @type {string} WebSocket URL for real-time market data streaming */
-    wsURL: 'wss://ws.mstock.trade',
+    wsURL: 'wss://ws.miraeassetmaps.in',
     /** @type {number} Request timeout in milliseconds - 7 seconds default */
     timeout: 7000,
     /** @type {boolean} Debug mode disabled by default for production */
